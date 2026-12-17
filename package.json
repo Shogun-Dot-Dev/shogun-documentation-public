@@ -1,6 +1,6 @@
 {
   "name": "shogun-documentation-public",
-  "version": "0.1.16",
+  "version": "0.1.17",
   "private": true,
   "description": "Public documentation registry for Shogun.dev projects and services.",
   "scripts": {
@@ -28,6 +28,7 @@
     "typescript": "~5.7.3"
   },
   "overrides": {
+    "css-what": "8.1.0",
     "cross-spawn": "^7.1.2",
     "websocket-driver": "^0.8.2",
     "webpack": "5.113.0",
